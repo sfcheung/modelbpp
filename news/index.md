@@ -1,6 +1,6 @@
 # Changelog
 
-## modelbpp 0.4.0.2
+## modelbpp 0.4.1
 
 ### Miscellaneous
 
