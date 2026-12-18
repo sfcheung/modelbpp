@@ -2,6 +2,8 @@
 
 ## modelbpp 0.4.1
 
+CRAN release: 2026-12-17
+
 ### Miscellaneous
 
 - Added `lav_options` to
